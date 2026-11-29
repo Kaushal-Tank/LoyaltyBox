@@ -1,0 +1,11 @@
+# Real settings and secrets must never be committed
+.env
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary test file (see README - delete after the connection test)
+test_db.php
